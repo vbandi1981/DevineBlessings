@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devine Blessings — Order &amp; Blessing Tracking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Pilot Geography Notice Bar -->
+    <div class="bg-tertiary text-on-tertiary py-2 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md flex items-center gap-2" data-design-text-token="body-md">
+          <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">location_on</span>
+          <span>Currently serving Vijayawada and Guntur. More cities coming soon!</span>
+        </p>
+        <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Pilot Phase · Andhra Pradesh</span>
+      </div>
+    </div>
+
+    <!-- Primary Site Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="36" height="36" rx="8" fill="#651B2E"></rect>
+            <path d="M18 7V29M11.5 14.5H24.5" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M13 24C15.5 22 20.5 22 23 24" stroke="#FFFDF7" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-primary tracking-wide leading-none truncate" data-design-text-token="title-md">DEVINE BLESSINGS</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Connecting Faith, Churches &amp; Loved Ones</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden xl:flex items-center gap-gutter-lg">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Home</a>
+          <a href="../church-directory/ChurchDirectory.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Find a Church</a>
+          <a href="../services/Services.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Services</a>
+          <a href="OrderAndBlessingTracking.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">Track Order</a>
+          <a href="../believer-dashboard/BelieverDashboard.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">My History</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md shrink-0">
+          <div class="hidden sm:flex items-center gap-1.5 bg-surface-container border border-outline-variant rounded-full px-3 py-1.5">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">near_me</span>
+            <label for="tracking-city-select" class="sr-only">Select Pilot City</label>
+            <select id="tracking-city-select" class="bg-transparent border-0 p-0 pr-6 font-label text-label-md text-on-surface focus:ring-0 cursor-pointer">
+              <option value="vijayawada" selected>Vijayawada, AP</option>
+              <option value="guntur">Guntur, AP</option>
+            </select>
+          </div>
+
+          <a href="../auth/AuthPortal.html" class="hidden md:inline-flex font-label text-label-lg text-on-surface hover:text-primary px-2 py-1.5 transition-colors duration-state-change" data-design-text-token="label-lg">Login / Register</a>
+
+          <a href="../marketplace/GiftMarketplace.html#cart-summary" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Cart</span>
+          </a>
+
+          <a href="../checkout/CheckoutAndBlessing.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart_checkout</span>
+            <span data-design-text-token="label-lg">Checkout</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Page Heading & Lookup -->
+        <section class="flex flex-col gap-gutter-md border-b border-outline-variant pb-gutter-lg">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1 max-w-2xl">
+              <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Hybrid Model C · Dual-Track Transparency</span>
+              <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Track Your Gift Order &amp; Blessing Request
+              </h1>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Gift delivery and church blessing review are tracked independently so you always have clear, honest updates.
+              </p>
+            </div>
+
+            <form id="lookup-form" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 w-full lg:w-auto">
+              <label for="lookup-input" class="sr-only">Enter Order ID or Blessing Request ID</label>
+              <input id="lookup-input" type="text" value="DB-VJA-2026-4821" placeholder="e.g. DB-VJA-2026-4821 or BLR-2026-1094" class="w-full sm:w-72 rounded-md border border-outline-variant bg-surface font-mono text-mono-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+              <button type="submit" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-lg">Track Status</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Sample Order Switcher -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Sample Pilot Orders:</span>
+            <button type="button" data-order="DB-VJA-2026-4821" class="sample-pill px-3 py-1 rounded-full bg-primary-container text-on-primary-container border border-primary font-mono text-mono-md tabular-nums">
+              DB-VJA-2026-4821 (Pending Blessing)
+            </button>
+            <button type="button" data-order="DB-GNT-2026-4784" class="sample-pill px-3 py-1 rounded-full bg-surface border border-outline-variant text-on-surface hover:bg-surface-container font-mono text-mono-md tabular-nums">
+              DB-GNT-2026-4784 (Scheduled)
+            </button>
+            <button type="button" data-order="DB-VJA-2026-4762" class="sample-pill px-3 py-1 rounded-full bg-surface border border-outline-variant text-on-surface hover:bg-surface-container font-mono text-mono-md tabular-nums">
+              DB-VJA-2026-4762 (Completed)
+            </button>
+          </div>
+        </section>
+
+        <!-- Dual-Track Status Cards -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+
+          <!-- Left Track: Gift Order & Delivery (DEVINE BLESSINGS) -->
+          <article class="rounded-xl bg-surface border border-outline-variant p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg h-full">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Managed Centrally · DEVINE BLESSINGS</span>
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Gift Delivery Status</h2>
+              </div>
+              <span id="gift-status-badge" class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">
+                Out for Delivery
+              </span>
+            </div>
+
+            <!-- Gift Summary Row -->
+            <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center gap-gutter-md">
+              <img id="gift-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBG0OmsxgXKl-4CV2ZpcZgObZ4DTVfBKv_-ov97wro91bezdU5LK589uvIWlStHqxlPsjwlml7ElumTz0kQgmpo2lw0TEpovjjK3jkB5sX7mkdNrEF1I3Sqp3X_QD7B6CARqDI3z2iIn55oug3q2tC7a8KdtdzlrYOYTdTOEFv4k-_ARWq1_wmQI10JiRVYX_apdRlY7XEjEcXUJgKFPvOVlEna3uEM2yDVko2_pKVEEgaIJGnfdm3JAgcsKQ" alt="Gift item" class="w-16 h-16 rounded-md object-cover border border-outline-variant shrink-0" data-stitch-original-src="e08951c718cbe61d===../../images/gift_pocket_bible.jpg">
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span id="order-id-label" class="font-mono text-mono-md text-primary tabular-nums">DB-VJA-2026-4821</span>
+                <h3 id="gift-name" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Pocket Holy Bible · ₹580</h3>
+                <p id="gift-recipient" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  To: Graceamma Rao · Vijayawada, AP
+                </p>
+              </div>
+            </div>
+
+            <!-- Gift Timeline -->
+            <ol id="gift-timeline" class="flex flex-col gap-gutter-md" aria-label="Gift Delivery Timeline"></ol>
+          </article>
+
+          <!-- Right Track: Church Blessing Request (Church Representative) -->
+          <article class="rounded-xl bg-surface-container-low border border-outline-variant p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg h-full">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Managed Independently · Church Representative</span>
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Blessing Request Status</h2>
+              </div>
+              <span id="blessing-status-badge" class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">
+                Pending Church Review
+              </span>
+            </div>
+
+            <!-- Church Summary Row -->
+            <div class="rounded-lg bg-surface border border-outline-variant p-gutter-md flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJjYr_nkqYAPMkZoEp8Cpo2mFY58W6eLoOSrCfeUw936oru5-LrGHYFbxNK5yFEYm-vCL83WG3uc3XPIP_PAjwyGYbVhpLdNp2gQloITvJJci7YBnpncvTa0yHrAWbvnEwFCtzB2Vs8g4iI8Zhf7o-rXBQqzInlJqs-nWfbxNEWsEYD9Uo4S0qvL8P9fTXXH1Ufg867xXF16lbRD3YsvF8iX8ujO8vx0ijD520BFL3RqoTucuq8LuyCbon0H4-EpTwm3nJR20" alt="St. Peter&#39;s Lutheran Church (East Parish)" class="w-16 h-16 rounded-md object-cover border border-outline-variant shrink-0" data-stitch-original-src="17200d3e0c88b3c3===../../images/st_peters_lutheran_enhanced.jpg">
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span id="blessing-id-label" class="font-mono text-mono-md text-primary tabular-nums">BLR-2026-1094</span>
+                <h3 id="church-name" class="font-title text-title-md text-on-surface" data-design-text-token="title-md">St. Peter&#39;s Lutheran Church (East Parish)</h3>
+                <p id="blessing-occasion" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Occasion: 70th Birthday Thanksgiving
+                </p>
+              </div>
+            </div>
+
+            <!-- Blessing Timeline -->
+            <ol id="blessing-timeline" class="flex flex-col gap-gutter-md" aria-label="Blessing Request Timeline"></ol>
+          </article>
+
+        </section>
+
+        <!-- Helpful Actions Strip -->
+        <section class="rounded-xl bg-surface-container border border-outline-variant p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Need Assistance With This Order?</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              For gift packaging or delivery queries, contact DEVINE BLESSINGS support. Church blessing schedules are confirmed directly by the parish office.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <a href="../church-profile/StPetersLutheranChurch.html" class="px-5 py-2.5 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change" data-design-text-token="label-lg">
+              View Church Profile
+            </a>
+            <a href="../marketplace/GiftMarketplace.html" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+              Send Another Gift
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer id="footer" class="bg-tertiary text-on-tertiary py-section border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-secondary" data-design-text-token="headline-md">DEVINE BLESSINGS</span>
+          <p class="font-body text-body-md text-surface-container max-w-sm text-pretty" data-design-text-token="body-md">
+            DEVINE BLESSINGS – Connecting Faith, Churches &amp; Loved Ones. Currently serving Vijayawada and Guntur in our controlled Andhra Pradesh pilot.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Platform</h3>
+          <a href="../home/Homepage.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Homepage</a>
+          <a href="../church-directory/ChurchDirectory.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Church Directory</a>
+          <a href="../marketplace/GiftMarketplace.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Gift Marketplace</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Pilot &amp; Governance</h3>
+          <p class="font-body text-body-md text-surface-container text-pretty" data-design-text-token="body-md">
+            Hybrid Model C: Gift fulfillment is managed centrally; church blessing requests are reviewed and confirmed solely by authorized church representatives.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="e08951c718cbe61d===../../images/gift_pocket_bible.jpg|||c5b454c9e5216e6b===../../images/gift_small_cross.jpg|||2d3035927a9f8efd===../../images/gift_greeting_card.jpg">
+    (function () {
+      const orders = {
+        'DB-VJA-2026-4821': {
+          orderId: 'DB-VJA-2026-4821',
+          blessingId: 'BLR-2026-1094',
+          giftName: 'Pocket Holy Bible · ₹580',
+          giftImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBG0OmsxgXKl-4CV2ZpcZgObZ4DTVfBKv_-ov97wro91bezdU5LK589uvIWlStHqxlPsjwlml7ElumTz0kQgmpo2lw0TEpovjjK3jkB5sX7mkdNrEF1I3Sqp3X_QD7B6CARqDI3z2iIn55oug3q2tC7a8KdtdzlrYOYTdTOEFv4k-_ARWq1_wmQI10JiRVYX_apdRlY7XEjEcXUJgKFPvOVlEna3uEM2yDVko2_pKVEEgaIJGnfdm3JAgcsKQ',
+          recipient: 'To: Graceamma Rao · Vijayawada, AP',
+          church: "St. Peter's Lutheran Church (East Parish)",
+          occasion: 'Occasion: 70th Birthday Thanksgiving',
+          giftBadge: { text: 'Out for Delivery', cls: 'px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm' },
+          blessingBadge: { text: 'Pending Church Review', cls: 'px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm' },
+          giftSteps: [
+            { title: 'Order Confirmed', desc: 'Payment received via UPI. Order queued for Vijayawada dispatch.', time: '22 Dec, 10:15 AM', state: 'done' },
+            { title: 'Gift Packed & Message Card Printed', desc: 'Pocket Holy Bible and personal message card sealed.', time: '22 Dec, 04:30 PM', state: 'done' },
+            { title: 'Out for Delivery in Vijayawada', desc: 'Courier en route to Bavajipet, Vijayawada.', time: '23 Dec, 09:40 AM', state: 'active' },
+            { title: 'Delivered to Recipient', desc: 'Pending recipient handoff.', time: 'Expected today', state: 'upcoming' }
+          ],
+          blessingSteps: [
+            { title: 'Blessing Request Submitted', desc: 'Routed to St. Peter\'s Lutheran Church (East Parish).', time: '22 Dec, 10:16 AM', state: 'done' },
+            { title: 'Pending Church Representative Review', desc: 'Awaiting independent review by the authorized parish office.', time: 'In Progress', state: 'active' },
+            { title: 'Accepted & Scheduled', desc: 'Service date and time will appear once accepted.', time: 'Pending', state: 'upcoming' },
+            { title: 'Blessing Confirmed Completed', desc: 'Confirmed only after prayer is offered by the church.', time: 'Pending', state: 'upcoming' }
+          ]
+        },
+        'DB-GNT-2026-4784': {
+          orderId: 'DB-GNT-2026-4784',
+          blessingId: 'BLR-2026-1081',
+          giftName: 'Small Brass Tabletop Cross · ₹650',
+          giftImg: 'https://lh3.googleusercontent.com/aida/ALJJyrCODQbFH17BvzOui67xSWBnpZz8XFeiMKwLLxcl-R7UfaQHmIaAuz3F7eNq8_KR78bOqWk9wjnHN0xkOVPdgcWju9H3I_m_tPaYvaaJlrsaTgZgLjbSa1k-5m6uzMM1dReOllKbbaKNq8l_FWNMYdlyM43mr-k7KDQYCQghlMI7HYHCJfrddKtLy7Tf1WXOnIegEhGYKNVnh2XmlSP5QDd90wchEkGULuB4qxmoN-QeK1mbyr_agAJ-3eNn',
+          recipient: 'To: Raju & Mary Moses · Guntur, AP',
+          church: "St. Peter's Lutheran Church (East Parish)",
+          occasion: 'Occasion: New Home Blessing',
+          giftBadge: { text: 'Delivered', cls: 'px-3 py-1 rounded-full bg-success-container text-success font-label text-label-sm' },
+          blessingBadge: { text: 'Accepted & Scheduled', cls: 'px-3 py-1 rounded-full bg-primary-container text-on-primary-container border border-primary font-label text-label-sm' },
+          giftSteps: [
+            { title: 'Order Confirmed', desc: 'Payment received for Guntur pilot delivery.', time: '20 Dec, 11:05 AM', state: 'done' },
+            { title: 'Gift Packed & Message Card Printed', desc: 'Small Brass Tabletop Cross packed securely.', time: '20 Dec, 05:10 PM', state: 'done' },
+            { title: 'Out for Delivery in Guntur', desc: 'Dispatched via Guntur local courier.', time: '21 Dec, 09:20 AM', state: 'done' },
+            { title: 'Delivered to Recipient', desc: 'Received by Raju Moses at Brodipet, Guntur.', time: '21 Dec, 01:45 PM', state: 'done' }
+          ],
+          blessingSteps: [
+            { title: 'Blessing Request Submitted', desc: 'Routed to authorized church representative.', time: '20 Dec, 11:06 AM', state: 'done' },
+            { title: 'Reviewed by Church Representative', desc: 'Prayer intention reviewed and accepted.', time: '21 Dec, 04:00 PM', state: 'done' },
+            { title: 'Accepted & Scheduled', desc: 'Scheduled for Fri, 26 Dec · Bible Study Prayer (07:00 PM).', time: '26 Dec, 07:00 PM', state: 'active' },
+            { title: 'Blessing Confirmed Completed', desc: 'Awaiting completion confirmation after Friday service.', time: 'Upcoming', state: 'upcoming' }
+          ]
+        },
+        'DB-VJA-2026-4762': {
+          orderId: 'DB-VJA-2026-4762',
+          blessingId: 'BLR-2026-1074',
+          giftName: 'Christian Greeting Card Set · ₹500',
+          giftImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAsWVtPuONfL_UVG27g2DkCLl1u2H444wm_eVqjL09_Kq0USpuJnZi-Z1fDWR1Kc4XNS7y8HSkpsjsv3H-_UvUYwyjreBJ85H1AWH4kmFTOUixLTP35NfVk3S8fzXzgM1b3l9r3z56AEGBEMuZAtt9-4pxjdNFWhDUswg-Zi6vm7d8R5xQIzsOCJEt2Zb_KgP0de36q3FCWPCck6-yJLczpn6pA6JYIj5aA0wUMJBwkVCuCe7Ac2HNIf0IiiQ',
+          recipient: 'To: John Wesley · Vijayawada, AP',
+          church: "St. Peter's Lutheran Church (East Parish)",
+          occasion: 'Occasion: Exam & Career Guidance',
+          giftBadge: { text: 'Delivered', cls: 'px-3 py-1 rounded-full bg-success-container text-success font-label text-label-sm' },
+          blessingBadge: { text: 'Blessing Completed', cls: 'px-3 py-1 rounded-full bg-success-container text-success font-label text-label-sm' },
+          giftSteps: [
+            { title: 'Order Confirmed', desc: 'Payment received for Vijayawada delivery.', time: '19 Dec, 02:10 PM', state: 'done' },
+            { title: 'Gift Packed & Message Card Printed', desc: 'Christian Greeting Card Set prepared.', time: '19 Dec, 06:00 PM', state: 'done' },
+            { title: 'Out for Delivery in Vijayawada', desc: 'Courier dispatched to Patamata, Vijayawada.', time: '20 Dec, 10:00 AM', state: 'done' },
+            { title: 'Delivered to Recipient', desc: 'Delivered to John Wesley.', time: '20 Dec, 12:30 PM', state: 'done' }
+          ],
+          blessingSteps: [
+            { title: 'Blessing Request Submitted', desc: 'Routed to St. Peter\'s Lutheran Church (East Parish).', time: '19 Dec, 02:11 PM', state: 'done' },
+            { title: 'Reviewed by Church Representative', desc: 'Accepted by Parish Office.', time: '20 Dec, 09:30 AM', state: 'done' },
+            { title: 'Scheduled for Sunday Evening Service', desc: 'Included in Sun, 21 Dec English Service.', time: '21 Dec, 07:00 PM', state: 'done' },
+            { title: 'Blessing Confirmed Completed', desc: 'Prayer offered at 07:15 PM and confirmed by Parish Office.', time: '21 Dec, 07:45 PM', state: 'done' }
+          ]
+        }
+      };
+
+      const lookupForm = document.getElementById('lookup-form');
+      const lookupInput = document.getElementById('lookup-input');
+      const samplePills = document.querySelectorAll('.sample-pill');
+
+      function renderSteps(containerId, steps) {
+        const el = document.getElementById(containerId);
+        el.innerHTML = steps.map((s) => {
+          let icon = 'radio_button_unchecked';
+          let iconClass = 'text-on-surface-variant bg-surface-container border-outline-variant';
+          if (s.state === 'done') {
+            icon = 'check_circle';
+            iconClass = 'text-success bg-success-container border-outline-variant';
+          } else if (s.state === 'active') {
+            icon = 'pending';
+            iconClass = 'text-primary bg-primary-container border-primary';
+          }
+          return `
+            <li class="flex items-start gap-gutter-md">
+              <div class="w-9 h-9 rounded-full border flex items-center justify-center shrink-0 ${iconClass}">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">${icon}</span>
+              </div>
+              <div class="flex-1 flex flex-col gap-0.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">${s.title}</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">${s.time}</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">${s.desc}</p>
+              </div>
+            </li>
+          `;
+        }).join('');
+      }
+
+      function loadOrder(key) {
+        const data = orders[key] || Object.values(orders).find((o) => o.blessingId === key) || orders['DB-VJA-2026-4821'];
+        document.getElementById('order-id-label').textContent = data.orderId;
+        document.getElementById('blessing-id-label').textContent = data.blessingId;
+        document.getElementById('gift-name').textContent = data.giftName;
+        document.getElementById('gift-img').src = data.giftImg;
+        document.getElementById('gift-recipient').textContent = data.recipient;
+        document.getElementById('church-name').textContent = data.church;
+        document.getElementById('blessing-occasion').textContent = data.occasion;
+
+        const gBadge = document.getElementById('gift-status-badge');
+        gBadge.textContent = data.giftBadge.text;
+        gBadge.className = data.giftBadge.cls;
+
+        const bBadge = document.getElementById('blessing-status-badge');
+        bBadge.textContent = data.blessingBadge.text;
+        bBadge.className = data.blessingBadge.cls;
+
+        renderSteps('gift-timeline', data.giftSteps);
+        renderSteps('blessing-timeline', data.blessingSteps);
+
+        samplePills.forEach((pill) => {
+          const active = pill.dataset.order === data.orderId;
+          pill.className = active
+            ? 'sample-pill px-3 py-1 rounded-full bg-primary-container text-on-primary-container border border-primary font-mono text-mono-md tabular-nums'
+            : 'sample-pill px-3 py-1 rounded-full bg-surface border border-outline-variant text-on-surface hover:bg-surface-container font-mono text-mono-md tabular-nums';
+        });
+      }
+
+      lookupForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        loadOrder(lookupInput.value.trim().toUpperCase());
+      });
+
+      samplePills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          lookupInput.value = pill.dataset.order;
+          loadOrder(pill.dataset.order);
+        });
+      });
+
+      loadOrder('DB-VJA-2026-4821');
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,568 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Church Directory — Devine Blessings</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Pilot Geography Notice Bar -->
+    <div class="bg-tertiary text-on-tertiary py-2 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md flex items-center gap-2" data-design-text-token="body-md">
+          <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">location_on</span>
+          <span>Currently serving Vijayawada and Guntur. More cities coming soon!</span>
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Pilot Phase · Andhra Pradesh</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Site Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="36" height="36" rx="8" fill="#651B2E"></rect>
+            <path d="M18 7V29M11.5 14.5H24.5" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M13 24C15.5 22 20.5 22 23 24" stroke="#FFFDF7" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-primary tracking-wide leading-none" data-design-text-token="title-md">DEVINE BLESSINGS</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant mt-0.5" data-design-text-token="label-sm">Connecting Faith, Churches &amp; Loved Ones</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden xl:flex items-center gap-gutter-lg">
+          <a href="../home/Homepage.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
+          <a href="ChurchDirectory.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">Find a Church</a>
+          <a href="../services/Services.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Services</a>
+          <a href="../tracking/OrderAndBlessingTracking.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Track Order</a>
+          <a href="../believer-dashboard/BelieverDashboard.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">My History</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md shrink-0">
+          <div class="hidden sm:flex items-center gap-1.5 bg-surface-container border border-outline-variant rounded-full px-3 py-1.5">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">near_me</span>
+            <label for="header-city-select" class="sr-only">Select Pilot City</label>
+            <select id="header-city-select" class="bg-transparent border-0 p-0 pr-6 font-label text-label-md text-on-surface focus:ring-0 cursor-pointer">
+              <option value="all" selected>Vijayawada &amp; Guntur</option>
+              <option value="Vijayawada">Vijayawada, AP</option>
+              <option value="Guntur">Guntur, AP</option>
+            </select>
+          </div>
+
+          <a href="../auth/AuthPortal.html" class="hidden md:inline-flex font-label text-label-lg text-on-surface hover:text-primary px-2 py-1.5" data-design-text-token="label-lg">Login / Register</a>
+
+          <a href="../marketplace/GiftMarketplace.html#cart-summary" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Cart</span>
+          </a>
+
+          <a href="../checkout/CheckoutAndBlessing.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart_checkout</span>
+            <span data-design-text-token="label-lg">Checkout</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Page Header -->
+        <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">
+              Pilot Church Discovery · Vijayawada &amp; Guntur
+            </span>
+            <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Find a Participating Church
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Browse churches across Vijayawada and Guntur. Official partner badges are displayed only after independent church verification and authorization.
+            </p>
+          </div>
+          <div class="rounded-md bg-surface-container border border-outline-variant px-4 py-3 flex items-center gap-2.5 shrink-0">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">verified_user</span>
+            <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+              <strong class="tabular-nums" id="church-count">4</strong> churches shown in pilot cities
+            </p>
+          </div>
+        </section>
+
+        <!-- Filter Panel -->
+        <section aria-label="Church filters" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+            <!-- Search by Church Name -->
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Church Name</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md">search</span>
+                <input id="filter-search" type="search" placeholder="Search church..." class="w-full rounded border border-outline-variant bg-surface pl-9 pr-3 py-2 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+              </div>
+            </label>
+
+            <!-- City Filter -->
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">City</span>
+              <select id="filter-city" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="all">All Pilot Cities</option>
+                <option value="Vijayawada">Vijayawada</option>
+                <option value="Guntur">Guntur</option>
+              </select>
+            </label>
+
+            <!-- Area / Locality Filter -->
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Area / Locality</span>
+              <select id="filter-locality" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="all">All Localities</option>
+                <option value="Governorpet">Governorpet (Vijayawada)</option>
+                <option value="Benz Circle">Benz Circle (Vijayawada)</option>
+                <option value="Brodipet">Brodipet (Guntur)</option>
+                <option value="Lakshmipuram">Lakshmipuram (Guntur)</option>
+              </select>
+            </label>
+
+            <!-- Denomination Filter -->
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Denomination</span>
+              <select id="filter-denomination" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="all">All Denominations</option>
+                <option value="Lutheran">Lutheran – Protestant</option>
+                <option value="CSI">CSI – Protestant</option>
+                <option value="Baptist">Baptist</option>
+              </select>
+            </label>
+
+            <!-- Diocese Filter -->
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Diocese / Association</span>
+              <select id="filter-diocese" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="all">All Dioceses</option>
+                <option value="AELC">Andhra Evangelical Lutheran (AELC)</option>
+                <option value="CSI-KG">CSI Krishna-Godavari Diocese</option>
+                <option value="GBA">Guntur Baptist Association</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-outline-variant">
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Active service is restricted to Vijayawada and Guntur. All non-onboarded listings are clearly marked as demonstration entries.
+            </p>
+            <button id="reset-filters" type="button" class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">
+              Reset All Filters
+            </button>
+          </div>
+        </section>
+
+        <!-- Church Cards Grid -->
+        <section aria-label="Church listings" id="church-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Card 1: St. Peter's Lutheran Church (Special Pilot Target #1) -->
+          <article class="church-card rounded-lg bg-surface-container-low border-2 border-secondary overflow-hidden flex flex-col justify-between h-full" data-city="Vijayawada" data-locality="Governorpet" data-denomination="Lutheran" data-diocese="AELC" data-name="st peter&#39;s lutheran church vijayawada">
+            <div>
+              <div class="relative h-56">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJjYr_nkqYAPMkZoEp8Cpo2mFY58W6eLoOSrCfeUw936oru5-LrGHYFbxNK5yFEYm-vCL83WG3uc3XPIP_PAjwyGYbVhpLdNp2gQloITvJJci7YBnpncvTa0yHrAWbvnEwFCtzB2Vs8g4iI8Zhf7o-rXBQqzInlJqs-nWfbxNEWsEYD9Uo4S0qvL8P9fTXXH1Ufg867xXF16lbRD3YsvF8iX8ujO8vx0ijD520BFL3RqoTucuq8LuyCbon0H4-EpTwm3nJR20" alt="St. Peter&#39;s Lutheran Church sanctuary in Governorpet, Vijayawada" class="w-full h-full object-cover" data-stitch-original-src="17200d3e0c88b3c3===../../images/st_peters_lutheran_enhanced.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">pending</span>
+                    <span>Onboarding / Partnership Pending</span>
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-surface-container font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                    Lutheran – Protestant
+                  </span>
+                </div>
+
+                <div>
+                  <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+                    St. Peter&#39;s Lutheran Church (East Parish)
+                  </h2>
+                  <p class="font-body text-body-md text-on-surface-variant flex items-center gap-1 mt-0.5" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+                    <span>Samba Murthy Road, Vijayawada · AELC · First Pilot Church</span>
+                  </p>
+                </div>
+
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  First church targeted for pilot onboarding in Vijayawada. Serving families with Sunday worship, pastoral care, and upcoming blessing request coordination.
+                </p>
+
+                <div class="rounded bg-surface border border-outline-variant px-3.5 py-2.5 flex items-center justify-between gap-2 font-body text-body-md">
+                  <span class="text-on-surface-variant">Sunday Worship</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums">08:30 AM – 10:30 AM</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="p-gutter-lg pt-0">
+              <a href="../church-profile/StPetersLutheranChurch.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Church Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 2: St. Paul's CSI Centenary Church (Demonstration Entry) -->
+          <article class="church-card rounded-lg bg-surface border border-outline-variant overflow-hidden flex flex-col justify-between h-full" data-city="Vijayawada" data-locality="Benz Circle" data-denomination="CSI" data-diocese="CSI-KG" data-name="st paul&#39;s csi centenary church benz circle vijayawada">
+            <div>
+              <div class="relative h-56">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeBNdpQfmWbih8JvdohC7_SmgUxRdmKA3nrfoplqKoaP0bxzBpFFRBdk1krmfqpxCXFOsNzs4YIMUJysAe17LMQ5AGu2DNXkyd3Hyzk23d0XUwSzogRQirlaDFeYnkUpObnLdqDqxQ17x5ujxi71Picm6PCU8U3fe30lY6VVp974XNvkdGgeH4FMPASgUSjOkC9u1ynssp-qkXQL7bx6g7mF4q1BxWvJaAZ1cCP2BvSOigHbZdOh6WNXsVON8A42Po2KzO0FcF" alt="St. Paul&#39;s CSI Centenary Church in Benz Circle, Vijayawada" class="w-full h-full object-cover" data-stitch-original-src="5995fa692ee4b874===../../images/st_pauls_vijayawada_enhanced.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+                    Demonstration Entry · Prospective
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-surface-container font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                    CSI – Protestant
+                  </span>
+                </div>
+
+                <div>
+                  <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+                    St. Paul&#39;s CSI Centenary Church
+                  </h2>
+                  <p class="font-body text-body-md text-on-surface-variant flex items-center gap-1 mt-0.5" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+                    <span>Benz Circle, Vijayawada · CSI Krishna-Godavari Diocese</span>
+                  </p>
+                </div>
+
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sample directory entry illustrating how verified CSI congregations in Vijayawada will display parish history and bilingual worship schedules.
+                </p>
+
+                <div class="rounded bg-surface-container-low border border-outline-variant px-3.5 py-2.5 flex items-center justify-between gap-2 font-body text-body-md">
+                  <span class="text-on-surface-variant">Sunday Service</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums">09:00 AM – 11:00 AM</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="p-gutter-lg pt-0">
+              <a href="../church-profile/StPetersLutheranChurch.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Church Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 3: Grace Lutheran Fellowship Church (Guntur Demonstration Entry) -->
+          <article class="church-card rounded-lg bg-surface border border-outline-variant overflow-hidden flex flex-col justify-between h-full" data-city="Guntur" data-locality="Brodipet" data-denomination="Lutheran" data-diocese="AELC" data-name="grace lutheran fellowship church brodipet guntur">
+            <div>
+              <div class="relative h-56">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsmqV0irYnC_w4WK9rzMcyUxtFyF7eTOSGWELbrDerlSnKVsg3tAMtGGqeZU5yH3bI55w4CjEOqYAEwEOdPzeuBH7q0WR1ZKXhj-NewUoJWH1lAe867BNOFjO2ot97LcVjveCbU3oIOQ2HarImHIBdUaqcCepw3tC5DpMUoImVZXy0znxEwMng1AoyOJAVGj26HN6GBEa94PHImCyvBBvxVDgLzRfj6KmfMbGmjWnTYGvR2C-E08oeJ4gWDR9wRg" alt="Grace Lutheran Fellowship Church in Brodipet, Guntur" class="w-full h-full object-cover" data-stitch-original-src="0c11770d1538568b===../../images/aelc_church_enhanced.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+                    Demonstration Entry · Prospective
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-surface-container font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                    Lutheran – Protestant
+                  </span>
+                </div>
+
+                <div>
+                  <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+                    Grace Lutheran Fellowship Church
+                  </h2>
+                  <p class="font-body text-body-md text-on-surface-variant flex items-center gap-1 mt-0.5" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+                    <span>Brodipet, Guntur · AELC</span>
+                  </p>
+                </div>
+
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sample Guntur listing demonstrating how Protestant churches in Brodipet can coordinate family blessing requests once authorized.
+                </p>
+
+                <div class="rounded bg-surface-container-low border border-outline-variant px-3.5 py-2.5 flex items-center justify-between gap-2 font-body text-body-md">
+                  <span class="text-on-surface-variant">Sunday Service</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums">08:00 AM – 10:00 AM</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="p-gutter-lg pt-0">
+              <a href="../church-profile/StPetersLutheranChurch.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Church Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 4: St. Luke's Baptist Sanctuary (Guntur Demonstration Entry) -->
+          <article class="church-card rounded-lg bg-surface border border-outline-variant overflow-hidden flex flex-col justify-between h-full" data-city="Guntur" data-locality="Lakshmipuram" data-denomination="Baptist" data-diocese="GBA" data-name="st luke&#39;s baptist sanctuary lakshmipuram guntur">
+            <div>
+              <div class="relative h-56">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfOrEMdR7QJUzS-gFQNst9i6TlFsLvSrL0k1SOu2dj2-DFbMGEZvkzcPTv1k1n6_PGXR4QQECTlWN17WIByO4socj5uxkaMqtKd5lASsQ6fcSGIKLE0WBZRDw3THwMh9vRZG4T9UFcf-Lmk-fILGXW5xeMYHHx7Vr9Wr1PB58ZSIs_XymP307DFduCEXe57uGkgUYUeKkezDnmcqVEa9p6p5ytXR9QJ18JZECudzb5obBHX0jvFu4r84L3N1yd2woK" alt="St. Luke&#39;s Baptist Sanctuary in Lakshmipuram, Guntur" class="w-full h-full object-cover" data-stitch-original-src="4f6c0c02ad4ede3d===../../images/guntur_church_enhanced.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+                    Demonstration Entry · Prospective
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-surface-container font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                    Baptist
+                  </span>
+                </div>
+
+                <div>
+                  <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+                    St. Luke&#39;s Baptist Sanctuary
+                  </h2>
+                  <p class="font-body text-body-md text-on-surface-variant flex items-center gap-1 mt-0.5" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+                    <span>Lakshmipuram, Guntur · Guntur Baptist Association</span>
+                  </p>
+                </div>
+
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sample directory entry for Lakshmipuram, Guntur, showcasing multi-denominational support in the Devine Blessings pilot architecture.
+                </p>
+
+                <div class="rounded bg-surface-container-low border border-outline-variant px-3.5 py-2.5 flex items-center justify-between gap-2 font-body text-body-md">
+                  <span class="text-on-surface-variant">Sunday Worship</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums">09:30 AM – 11:30 AM</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="p-gutter-lg pt-0">
+              <a href="../church-profile/StPetersLutheranChurch.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Church Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+        </section>
+
+        <!-- Empty State (hidden unless filters match 0) -->
+        <div id="empty-state" hidden class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-display-md text-on-surface-variant" aria-hidden="true">church</span>
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">No matching churches found</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Try clearing one or more filters. Currently, only churches in Vijayawada and Guntur are listed in the pilot.
+          </p>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer id="footer" class="bg-tertiary text-on-tertiary py-section border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-secondary" data-design-text-token="headline-md">DEVINE BLESSINGS</span>
+          <p class="font-body text-body-md text-surface-container max-w-sm text-pretty" data-design-text-token="body-md">
+            DEVINE BLESSINGS – Connecting Faith, Churches &amp; Loved Ones. Currently serving Vijayawada and Guntur in our controlled Andhra Pradesh pilot.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Platform</h3>
+          <a href="ChurchDirectory.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Church Directory</a>
+          <a href="../home/Homepage.html#gifts" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Gift Marketplace</a>
+          <a href="../church-profile/StPetersLutheranChurch.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">St. Peter&#39;s Lutheran Church</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Pilot &amp; Governance</h3>
+          <p class="font-body text-body-md text-surface-container text-pretty" data-design-text-token="body-md">
+            Hybrid Model C: Gift fulfillment is managed centrally; church blessing requests are reviewed and confirmed solely by authorized church representatives.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('filter-search');
+      const citySelect = document.getElementById('filter-city');
+      const headerCitySelect = document.getElementById('header-city-select');
+      const localitySelect = document.getElementById('filter-locality');
+      const denomSelect = document.getElementById('filter-denomination');
+      const dioceseSelect = document.getElementById('filter-diocese');
+      const resetBtn = document.getElementById('reset-filters');
+      const cards = document.querySelectorAll('.church-card');
+      const countEl = document.getElementById('church-count');
+      const emptyEl = document.getElementById('empty-state');
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        const city = citySelect.value;
+        const loc = localitySelect.value;
+        const denom = denomSelect.value;
+        const diocese = dioceseSelect.value;
+
+        let visible = 0;
+        cards.forEach(function (card) {
+          const matchSearch = !q || card.getAttribute('data-name').includes(q);
+          const matchCity = city === 'all' || card.getAttribute('data-city') === city;
+          const matchLoc = loc === 'all' || card.getAttribute('data-locality') === loc;
+          const matchDenom = denom === 'all' || card.getAttribute('data-denomination') === denom;
+          const matchDiocese = diocese === 'all' || card.getAttribute('data-diocese') === diocese;
+
+          if (matchSearch && matchCity && matchLoc && matchDenom && matchDiocese) {
+            card.hidden = false;
+            visible += 1;
+          } else {
+            card.hidden = true;
+          }
+        });
+
+        if (countEl) countEl.textContent = String(visible);
+        if (emptyEl) emptyEl.hidden = visible > 0;
+      }
+
+      [searchInput, citySelect, localitySelect, denomSelect, dioceseSelect].forEach(function (el) {
+        if (el) el.addEventListener('input', applyFilters);
+        if (el) el.addEventListener('change', applyFilters);
+      });
+
+      if (headerCitySelect && citySelect) {
+        headerCitySelect.addEventListener('change', function (e) {
+          citySelect.value = e.target.value;
+          applyFilters();
+        });
+        citySelect.addEventListener('change', function (e) {
+          headerCitySelect.value = e.target.value;
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          citySelect.value = 'all';
+          headerCitySelect.value = 'all';
+          localitySelect.value = 'all';
+          denomSelect.value = 'all';
+          dioceseSelect.value = 'all';
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

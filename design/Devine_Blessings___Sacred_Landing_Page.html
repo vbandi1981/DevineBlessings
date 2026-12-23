@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devine Blessings — Sacred Landing Page</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Grand Sacred Animations (transform & opacity only) */
+    @keyframes sacredSpinSlow {
+      0% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(180deg) scale(1.03); }
+      100% { transform: rotate(360deg) scale(1); }
+    }
+    @keyframes sacredSpinReverse {
+      0% { transform: rotate(360deg) scale(1.02); }
+      50% { transform: rotate(180deg) scale(0.98); }
+      100% { transform: rotate(0deg) scale(1.02); }
+    }
+    @keyframes haloBreathe {
+      0%, 100% { opacity: 0.45; transform: scale(0.96); }
+      50% { opacity: 0.85; transform: scale(1.05); }
+    }
+    @keyframes crossFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-140%) skewX(-18deg); opacity: 0; }
+      20% { opacity: 0.35; }
+      50% { transform: translateX(180%) skewX(-18deg); opacity: 0; }
+      100% { transform: translateX(180%) skewX(-18deg); opacity: 0; }
+    }
+    @keyframes moteRise {
+      0% { transform: translateY(24px) scale(0.7); opacity: 0; }
+      25% { opacity: 0.85; }
+      80% { opacity: 0.55; }
+      100% { transform: translateY(-72px) scale(1.1); opacity: 0; }
+    }
+    @keyframes fadeRise {
+      0% { opacity: 0; transform: translateY(22px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes crossReveal {
+      0% { opacity: 0; transform: scale(0.92) translateY(20px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .anim-spin-slow {
+      animation: sacredSpinSlow 42s linear infinite;
+    }
+    .anim-spin-reverse {
+      animation: sacredSpinReverse 56s linear infinite;
+    }
+    .anim-halo-breathe {
+      animation: haloBreathe 6s ease-in-out infinite;
+    }
+    .anim-cross-float {
+      animation: crossFloat 7s ease-in-out infinite;
+    }
+    .anim-shimmer {
+      animation: shimmerSweep 7.5s ease-in-out infinite;
+    }
+    .anim-mote-1 { animation: moteRise 6.5s ease-in-out infinite; }
+    .anim-mote-2 { animation: moteRise 8.2s ease-in-out 1.8s infinite; }
+    .anim-mote-3 { animation: moteRise 7.4s ease-in-out 3.4s infinite; }
+
+    .entrance-cross { animation: crossReveal 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
+    .entrance-verse { animation: fadeRise 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both; }
+    .entrance-ref { animation: fadeRise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1.4s both; }
+
+    .actions-stage {
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .anim-spin-slow,
+      .anim-spin-reverse,
+      .anim-halo-breathe,
+      .anim-cross-float,
+      .anim-shimmer,
+      .anim-mote-1,
+      .anim-mote-2,
+      .anim-mote-3,
+      .entrance-cross,
+      .entrance-verse,
+      .entrance-ref {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .actions-stage {
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        pointer-events: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-tertiary text-on-tertiary font-body antialiased">
+  <main class="relative min-h-screen overflow-hidden bg-tertiary text-on-tertiary flex items-center justify-center py-section px-gutter-md lg:px-gutter-xl">
+
+    <!-- Ambient Sacred SVG Geometry Backdrop -->
+    <div class="absolute inset-0 pointer-events-none flex items-center justify-center overflow-hidden opacity-25" aria-hidden="true">
+      <svg viewBox="0 0 800 800" class="w-full max-w-4xl h-auto anim-spin-slow">
+        <circle cx="400" cy="400" r="340" fill="none" stroke="#C6A15B" stroke-width="1" stroke-dasharray="6 12" style="transform-box: fill-box; transform-origin: center;"></circle>
+        <circle cx="400" cy="400" r="270" fill="none" stroke="#FFFDF7" stroke-width="0.75" stroke-dasharray="2 14" style="transform-box: fill-box; transform-origin: center;"></circle>
+        <path d="M400 32 L400 768 M32 400 L768 400" stroke="#C6A15B" stroke-width="0.5" stroke-opacity="0.35" style="transform-box: fill-box; transform-origin: center;"></path>
+      </svg>
+    </div>
+
+    <div id="landing-stage" class="relative z-10 max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+      <!-- Holy Cross Sanctuary Showcase -->
+      <div class="lg:col-span-5 flex items-center justify-center">
+        <div class="entrance-cross relative w-full max-w-sm flex items-center justify-center">
+          <!-- Outer Rotating Halo Ring -->
+          <svg viewBox="0 0 420 420" class="absolute inset-0 w-full h-full pointer-events-none anim-spin-reverse opacity-65" aria-hidden="true">
+            <circle cx="210" cy="210" r="196" fill="none" stroke="#C6A15B" stroke-width="1.2" stroke-dasharray="10 8" style="transform-box: fill-box; transform-origin: center;"></circle>
+            <circle cx="210" cy="210" r="176" fill="none" stroke="#FFFDF7" stroke-width="0.8" stroke-opacity="0.5" style="transform-box: fill-box; transform-origin: center;"></circle>
+          </svg>
+
+          <!-- Breathing Golden Aura -->
+          <div class="absolute inset-6 rounded-full bg-secondary opacity-20 anim-halo-breathe pointer-events-none" aria-hidden="true"></div>
+
+          <!-- Floating Cross Card -->
+          <div class="relative anim-cross-float rounded-xl overflow-hidden border-2 border-secondary bg-tertiary shadow-lg w-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4vo0bZS29OdznVkDQQKyGbHJvnI42MnbHGPffkal8GMdGGfyfG7mN6W-mDuX2dXn2GLs2dTW4EiIqGGTNW_EC3k-gqZtbC-8eVxTRLWp3PD8FZE7tpnBWS2B618N-Rjd49H76Xtv6xdFxOVEp7t_Y_tZxh-cK7al6jR0IsFFEWysn-cUa3H_wj-85mO7_k5BZxWNGNP17btiutGu3NexDJjz2RyOm7aoi5hqL0RvL4Z0GlgNdDYQzMQ" alt="Empty golden brass Holy Cross bathed in warm morning light inside a stone sanctuary" class="w-full h-auto object-cover block" data-stitch-original-src="40d7709ba4b128f4===../../images/holy_cross_hero.jpg">
+
+            <!-- Shimmer Light Sweep -->
+            <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+              <div class="w-1/2 h-full bg-secondary opacity-25 anim-shimmer"></div>
+            </div>
+
+            <!-- Rising Golden Light Motes -->
+            <svg viewBox="0 0 300 400" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true">
+              <circle cx="72" cy="290" r="3" fill="#FFFDF7" class="anim-mote-1" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle cx="220" cy="260" r="2.5" fill="#C6A15B" class="anim-mote-2" style="transform-box: fill-box; transform-origin: center;"></circle>
+              <circle cx="145" cy="310" r="2" fill="#FFFDF7" class="anim-mote-3" style="transform-box: fill-box; transform-origin: center;"></circle>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Universal Blessing & Post-Animation Actions -->
+      <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left gap-gutter-lg">
+        <blockquote class="flex flex-col gap-gutter-md">
+          <h1 class="entrance-verse font-display text-display-lg-mobile lg:text-display-lg text-on-tertiary text-balance leading-tight" data-design-text-token="display-lg">
+            “The Lord bless you and keep you; the Lord make His face shine upon you and be gracious to you; the Lord lift up His countenance upon you and give you peace.”
+          </h1>
+          <footer id="blessing-ref" class="entrance-ref flex items-center justify-center lg:justify-start">
+            <span class="px-4 py-1.5 rounded-full bg-secondary text-on-secondary font-label text-label-md" data-design-text-token="label-md">Numbers 6:24–26</span>
+          </footer>
+        </blockquote>
+
+        <!-- Two Buttons: Appear Only After Entrance Animation Completes -->
+        <div id="landing-actions" class="actions-stage opacity-0 translate-y-3 pointer-events-none flex flex-wrap items-center justify-center lg:justify-start gap-gutter-md pt-2">
+          <a href="../auth/AuthPortal.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">ENTER WEBSITE</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <button type="button" id="replay-animation-btn" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded border border-secondary bg-tertiary text-on-tertiary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">replay</span>
+            <span data-design-text-token="label-lg">REPLAY</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const stage = document.getElementById('landing-stage');
+      const actions = document.getElementById('landing-actions');
+      const replayBtn = document.getElementById('replay-animation-btn');
+      let revealTimer = null;
+
+      function showActions() {
+        actions.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+        actions.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+      }
+
+      function hideActions() {
+        actions.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+        actions.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
+      }
+
+      function scheduleReveal() {
+        if (revealTimer) clearTimeout(revealTimer);
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          showActions();
+          return;
+        }
+        revealTimer = setTimeout(showActions, 2350);
+      }
+
+      scheduleReveal();
+
+      replayBtn.addEventListener('click', () => {
+        hideActions();
+        const animated = stage.querySelectorAll('.entrance-cross, .entrance-verse, .entrance-ref');
+        animated.forEach((el) => {
+          const classes = Array.from(el.classList).filter((c) => c.startsWith('entrance-'));
+          el.classList.remove(...classes);
+          void el.offsetWidth;
+          el.classList.add(...classes);
+        });
+        scheduleReveal();
+      });
+    })();
+  </script>
+
+
+</body></html>

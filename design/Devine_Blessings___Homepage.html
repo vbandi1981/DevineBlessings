@@ -1,0 +1,646 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devine Blessings — Connecting Faith, Churches &amp; Loved Ones</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Pilot Geography Notice Bar -->
+    <div class="bg-tertiary text-on-tertiary py-2 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md flex items-center gap-2" data-design-text-token="body-md">
+          <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">location_on</span>
+          <span>Currently serving Vijayawada and Guntur. More cities coming soon!</span>
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Pilot Phase · Andhra Pradesh</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Site Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="Homepage.html" class="flex items-center gap-2.5 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="36" height="36" rx="8" fill="#651B2E"></rect>
+            <path d="M18 7V29M11.5 14.5H24.5" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M13 24C15.5 22 20.5 22 23 24" stroke="#FFFDF7" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-primary tracking-wide leading-none" data-design-text-token="title-md">DEVINE BLESSINGS</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant mt-0.5" data-design-text-token="label-sm">Connecting Faith, Churches &amp; Loved Ones</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden xl:flex items-center gap-gutter-lg">
+          <a href="Homepage.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">Home</a>
+          <a href="../church-directory/ChurchDirectory.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Find a Church</a>
+          <a href="../services/Services.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Services</a>
+          <a href="../tracking/OrderAndBlessingTracking.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Track Order</a>
+          <a href="../believer-dashboard/BelieverDashboard.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">My History</a>
+        </nav>
+
+        <!-- Global Actions & City Selector -->
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md shrink-0">
+          <div class="hidden sm:flex items-center gap-1.5 bg-surface-container border border-outline-variant rounded-full px-3 py-1.5">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">near_me</span>
+            <label for="header-city-select" class="sr-only">Select Pilot City</label>
+            <select id="header-city-select" class="bg-transparent border-0 p-0 pr-6 font-label text-label-md text-on-surface focus:ring-0 cursor-pointer">
+              <option value="vijayawada" selected>Vijayawada, AP</option>
+              <option value="guntur">Guntur, AP</option>
+            </select>
+          </div>
+
+          <a href="../auth/AuthPortal.html" class="hidden md:inline-flex font-label text-label-lg text-on-surface hover:text-primary px-2 py-1.5 transition-colors duration-state-change" data-design-text-token="label-lg">Login / Register</a>
+
+          <a href="../marketplace/GiftMarketplace.html#cart-summary" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Cart</span>
+          </a>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../checkout/CheckoutAndBlessing.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart_checkout</span>
+            <span data-design-text-token="label-lg">Checkout</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden bg-tertiary text-on-tertiary">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeBNdpQfmWbih8JvdohC7_SmgUxRdmKA3nrfoplqKoaP0bxzBpFFRBdk1krmfqpxCXFOsNzs4YIMUJysAe17LMQ5AGu2DNXkyd3Hyzk23d0XUwSzogRQirlaDFeYnkUpObnLdqDqxQ17x5ujxi71Picm6PCU8U3fe30lY6VVp974XNvkdGgeH4FMPASgUSjOkC9u1ynssp-qkXQL7bx6g7mF4q1BxWvJaAZ1cCP2BvSOigHbZdOh6WNXsVON8A42Po2KzO0FcF" alt="St. Paul&#39;s Cathedral architecture in Vijayawada, Andhra Pradesh" class="absolute inset-0 w-full h-full object-cover object-center opacity-25" data-stitch-original-src="5995fa692ee4b874===../../images/st_pauls_vijayawada_enhanced.jpg">
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <!-- Location Badge -->
+            <div class="inline-flex items-center self-start gap-2 px-4 py-1.5 rounded-full bg-secondary text-on-secondary font-label text-label-md">
+              <span class="w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+              <span data-design-text-token="label-md">Now Serving: Vijayawada &amp; Guntur</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-tertiary text-balance" data-design-text-token="display-lg">
+              Share Faith. Send Love. Spread Blessings.
+            </h1>
+
+            <p class="font-body text-body-lg text-on-tertiary max-w-prose text-pretty" data-design-text-token="body-lg">
+              Meaningful Christian gifts and heartfelt blessings, connecting you with participating churches and your loved ones.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="../marketplace/GiftMarketplace.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">Explore Gifts</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="../church-directory/ChurchDirectory.html" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded border border-secondary bg-tertiary text-on-tertiary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">church</span>
+                <span data-design-text-token="label-lg">Find a Church</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Pilot City Selector Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-lg bg-surface text-on-surface p-gutter-lg lg:p-gutter-xl border border-outline-variant shadow-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Select Your Pilot City</h2>
+                <span class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">2 Active Cities</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Choose your delivery and church blessing city to view local participating churches and gift availability.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md" role="radiogroup" aria-label="Pilot city selection">
+                <button type="button" data-city-btn="vijayawada" aria-pressed="true" class="city-card rounded-md p-gutter-md border-2 border-primary bg-primary-container text-left flex flex-col gap-1 transition-colors duration-state-change cursor-pointer">
+                  <div class="flex items-center justify-between">
+                    <span class="font-title text-title-md text-on-primary-container" data-design-text-token="title-md">Vijayawada</span>
+                    <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  </div>
+                  <span class="font-body text-body-md text-on-primary-container" data-design-text-token="body-md">Andhra Pradesh</span>
+                </button>
+
+                <button type="button" data-city-btn="guntur" aria-pressed="false" class="city-card rounded-md p-gutter-md border border-outline-variant bg-surface-container-low text-left flex flex-col gap-1 transition-colors duration-state-change hover:bg-surface-container cursor-pointer">
+                  <div class="flex items-center justify-between">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Guntur</span>
+                    <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">radio_button_unchecked</span>
+                  </div>
+                  <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Andhra Pradesh</span>
+                </button>
+              </div>
+
+              <div class="rounded bg-surface-container p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg shrink-0 mt-0.5" aria-hidden="true">info</span>
+                <p id="active-city-summary" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                  Showing churches, gifts, and delivery slots for <strong>Vijayawada, Andhra Pradesh</strong>. Orders outside Vijayawada and Guntur are not yet available.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four Service Categories -->
+      <section id="how-it-works" class="py-section bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              How Devine Blessings Serves Your Family
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Centralized gift curation paired with respectful, church-verified blessing coordination.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <a href="#churches" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface-container h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-full bg-primary-container text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">church</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Find Your Church</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Browse verified and onboarding churches in Vijayawada and Guntur with service timings and parish details.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-primary" data-design-text-token="label-lg">
+                Browse Directory <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- Service 2 -->
+            <a href="#gifts" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface-container h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Send a Holy Gift</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Order Family Bibles, Rosaries, Holy Crosses, and Prayer Kits packaged and delivered with care.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-primary" data-design-text-token="label-lg">
+                Shop Religious Gifts <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- Service 3 -->
+            <a href="../church-profile/StPetersLutheranChurch.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface-container h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-full bg-primary-container text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volunteer_activism</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Request a Church Blessing</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Submit a separate blessing request for review and scheduling by an authorized church representative.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-primary" data-design-text-token="label-lg">
+                View Blessing Process <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- Service 4 -->
+            <a href="#gifts" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:bg-surface-container h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cake</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Celebrate Special Moments</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Mark baptisms, birthdays, anniversaries, and housewarmings with curated celebration hampers and cakes.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-primary" data-design-text-token="label-lg">
+                Explore Celebrations <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Pilot Church Integration: St. Peter's Lutheran Church -->
+      <section id="churches" class="py-section bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Featured Pilot Church
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Our first church targeted for onboarding in Vijayawada, demonstrating transparent partnership statuses.
+              </p>
+            </div>
+            <span class="px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">
+              Hybrid Model C · Verified Governance
+            </span>
+          </div>
+
+          <article class="rounded-lg bg-surface-container-low border border-outline-variant overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 relative min-h-[280px]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJjYr_nkqYAPMkZoEp8Cpo2mFY58W6eLoOSrCfeUw936oru5-LrGHYFbxNK5yFEYm-vCL83WG3uc3XPIP_PAjwyGYbVhpLdNp2gQloITvJJci7YBnpncvTa0yHrAWbvnEwFCtzB2Vs8g4iI8Zhf7o-rXBQqzInlJqs-nWfbxNEWsEYD9Uo4S0qvL8P9fTXXH1Ufg867xXF16lbRD3YsvF8iX8ujO8vx0ijD520BFL3RqoTucuq8LuyCbon0H4-EpTwm3nJR20" alt="St. Peter&#39;s Lutheran Church sanctuary in Vijayawada, Andhra Pradesh" class="w-full h-full object-cover" data-stitch-original-src="17200d3e0c88b3c3===../../images/st_peters_lutheran_enhanced.jpg">
+            </div>
+            <div class="lg:col-span-7 p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <!-- COMPONENT: badge-status-warning -->
+                  <span data-component-id="badge-status-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">pending</span>
+                    <span data-design-text-token="label-sm">Onboarding / Partnership Pending</span>
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-surface-container font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                    Lutheran – Protestant
+                  </span>
+                </div>
+
+                <div>
+                  <h3 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                    St. Peter&#39;s Lutheran Church (East Parish), Vijayawada
+                  </h3>
+                  <p class="font-body text-body-md text-on-surface-variant flex items-center gap-1.5 mt-1" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+                    <span>Samba Murthy Road, Vijayawada, Andhra Pradesh · First Pilot Church</span>
+                  </p>
+                </div>
+
+                <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Currently in the formal onboarding and representative verification stage. Once activated as an Active Partner, authorized church representatives will review and schedule incoming blessing requests directly.
+                </p>
+
+                <!-- Hybrid Model C Transparency Callout -->
+                <div class="rounded-md bg-surface border border-outline-variant p-gutter-md flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg shrink-0" aria-hidden="true">verified_user</span>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    <strong class="text-on-surface">Blessing Request Policy:</strong> Placing a gift order never automatically grants a blessing. All blessing requests are independently reviewed, accepted, or declined by the church.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+                <a href="../church-profile/StPetersLutheranChurch.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-on-primary-container">
+                  <span data-design-text-token="label-lg">View Church Profile</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Additional Guntur &amp; Vijayawada churches onboarding soon
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Curated Gift Marketplace Preview -->
+      <section id="gifts" class="py-section bg-surface-container-low border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Christian Gift Marketplace
+              </h2>
+              <p id="marketplace-city-subtitle" class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Curated religious gifts, celebration cakes, and gift combos available for delivery in Vijayawada.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container border border-primary font-label text-label-md" data-design-text-token="label-md">All Gifts</span>
+              <span class="px-4 py-1.5 rounded-full bg-surface border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Religious Gifts</span>
+              <span class="px-4 py-1.5 rounded-full bg-surface border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Celebration Gifts</span>
+              <span class="px-4 py-1.5 rounded-full bg-surface border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Gift Combos</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Product 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-surface border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDReFgkypDdx6r85pLG9EaImJAoNURLRJfJNYu7OYtPiYgdGa-3TXELJsYBlYo18dZk21zNMRQzvzgpSFN6o_1AAC_yTdR9l3yCSM4E6PVL6iYUB8ITd8cA1MlcAQkIOUDcPuLoPE2nzz9hdxru2VCnCTkuMwwJT7xTUWJj3mPLDLRoXl4Wnjis3jBaj0MP7hF-DhL4I3AiAxihWa7F6v3HNMK0c6SbkZQk15fe1DTjqZrNen6hqqGqI0s" alt="Family Heritage Holy Bible with gold edges" class="w-full h-56 object-cover" data-stitch-original-src="bead833d475316a7===../../images/gift_holy_bible.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Religious Gifts</span>
+                    <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">In Stock</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Family Heritage Holy Bible</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Burgundy leather-bound edition with gold-gilded pages and family dedication register.
+                  </p>
+                </div>
+              </div>
+              <div class="p-gutter-lg pt-0 flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between border-t border-outline-variant pt-gutter-md">
+                  <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">₹1,450</span>
+                  <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Optional blessing request</span>
+                </div>
+                <footer class="flex items-center gap-gutter-sm">
+                  <button type="button" class="flex-1 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                  <button type="button" class="px-4 py-2.5 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Buy Now</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-surface border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgXyEP05gSlzoQQ2OcfoReDrJO7eE5qaS4ZDP7ld2Ek2t51rDfa_W5RkTsOby71FjT9GWqBBL5zubHNfMSghQzxegVm4Y2sGHnsasGyG2GG_acSO6hG863_opzBKjVNhAUpgCgNQKiEuOBt4kezaSg_CFSC8HCXBKGg_JGlrBxzuN6h4jh9FyXLXIR6Vnce84qCoRZI3cBVMNhnXW_mfsU4Mh06nRBW8GKRQupWW2yRqD8ShRmxXMjiVoVUA" alt="Olive Wood Rosary and Brass Holy Cross Combo" class="w-full h-56 object-cover" data-stitch-original-src="bd438e5868aa908e===../../images/gift_rosary_cross.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Gift Combos</span>
+                    <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">In Stock</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Rosary &amp; Brass Cross Kit</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Handcrafted olive wood rosary paired with a tabletop brass cross in a presentation box.
+                  </p>
+                </div>
+              </div>
+              <div class="p-gutter-lg pt-0 flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between border-t border-outline-variant pt-gutter-md">
+                  <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">₹980</span>
+                  <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Optional blessing request</span>
+                </div>
+                <footer class="flex items-center gap-gutter-sm">
+                  <button type="button" class="flex-1 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                  <button type="button" class="px-4 py-2.5 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Buy Now</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-surface border border-outline-variant overflow-hidden flex flex-col justify-between h-full">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRk7evlrHiF5YcaMTVCsNQiIkADxBf1mILtJQFH3cbIgeQuBT_aurwtJTsyrw_5bFSFqexCkrqbR7Adv70sBggCbFNbmg8xEGz4uT2_OXMrfPvLm3FffGGTbszrfkPAAWiFucpysdwe57nJw3NpiuRrOrgV1dCrfP8QNMItKAYt52-0vcrEImHu-JDtGwQDL96gfrcGQXQ-yW9rnUcHOEdmpO-oJgmMlkGpTsGe_uBemaeKZbplP8ifr9er6ag_jw" alt="Ivory and Gold Celebration Cake" class="w-full h-56 object-cover" data-stitch-original-src="42d3618de586788a===../../images/gift_celebration_cake.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Celebration Gifts</span>
+                    <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">Same-Day Local</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Grace Anniversary Cake (1 kg)</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Freshly baked vanilla almond cake with subtle gold accents and custom greeting card.
+                  </p>
+                </div>
+              </div>
+              <div class="p-gutter-lg pt-0 flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between border-t border-outline-variant pt-gutter-md">
+                  <span class="font-mono text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">₹1,250</span>
+                  <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Pilot city delivery</span>
+                </div>
+                <footer class="flex items-center gap-gutter-sm">
+                  <button type="button" class="flex-1 px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                  <button type="button" class="px-4 py-2.5 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Buy Now</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future India Expansion Section -->
+      <section id="expansion" class="py-section bg-surface border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+              Future Vision · Upcoming Regions
+            </span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Growing Across India, One Blessing at a Time.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              While our controlled pilot serves only Vijayawada and Guntur today, our platform is architected to onboard churches and gifting partners across India.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-3 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Andhra Pradesh (Pilot Active: Vijayawada &amp; Guntur)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Telangana (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Kerala (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Tamil Nadu (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Karnataka (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Goa (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Maharashtra (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Delhi (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Northeast India (Coming Soon)</span>
+              <span class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Other Indian States</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLJhW3XJGC3JlLuA0wxpADSJh-yB6QuzzpAN17jM6DB7mHSF9DS6rNq9fGGD3TnMxL5uSp_DoVJqlYac73ed3qRM0SEtaW4AXyCwWCCSAok3Qxcggww9CpmGFKI0cZn8ZdyZjpbzx7qt8NJ3QmD7hc9s8nH-42c-kySIEBKK81cICsr4jafebKlvMbGRo5Pe3h35KAx0wUG1LwCbGNWY7AAvUp34QXMOYBEK4UTXuYd3B1Ne1b2vSXaXXC2lI" alt="Map of India highlighting Vijayawada and Guntur pilot with upcoming pan-India expansion regions" class="w-full h-80 object-cover rounded-md" data-stitch-original-src="028fdefe649e0e04===../../images/india_expansion_map.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-tertiary text-on-tertiary py-section border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-secondary" data-design-text-token="headline-md">DEVINE BLESSINGS</span>
+          <p class="font-body text-body-md text-surface-container max-w-sm text-pretty" data-design-text-token="body-md">
+            DEVINE BLESSINGS – Connecting Faith, Churches &amp; Loved Ones. Currently serving Vijayawada and Guntur in our controlled Andhra Pradesh pilot.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Platform</h3>
+          <a href="#churches" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Church Directory</a>
+          <a href="#gifts" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Gift Marketplace</a>
+          <a href="../church-profile/StPetersLutheranChurch.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">St. Peter&#39;s Lutheran Church</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Pilot &amp; Governance</h3>
+          <p class="font-body text-body-md text-surface-container text-pretty" data-design-text-token="body-md">
+            Hybrid Model C: Gift fulfillment is managed centrally; church blessing requests are reviewed and confirmed solely by authorized church representatives.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const cityButtons = document.querySelectorAll('[data-city-btn]');
+      const headerSelect = document.getElementById('header-city-select');
+      const summaryEl = document.getElementById('active-city-summary');
+      const marketSubtitle = document.getElementById('marketplace-city-subtitle');
+
+      function setCity(city) {
+        const label = city === 'guntur' ? 'Guntur, Andhra Pradesh' : 'Vijayawada, Andhra Pradesh';
+        const shortName = city === 'guntur' ? 'Guntur' : 'Vijayawada';
+
+        if (headerSelect) headerSelect.value = city;
+        if (summaryEl) {
+          summaryEl.innerHTML = 'Showing churches, gifts, and delivery slots for <strong>' + label + '</strong>. Orders outside Vijayawada and Guntur are not yet available.';
+        }
+        if (marketSubtitle) {
+          marketSubtitle.textContent = 'Curated religious gifts, celebration cakes, and gift combos available for delivery in ' + shortName + '.';
+        }
+
+        cityButtons.forEach(function (btn) {
+          const isSelected = btn.getAttribute('data-city-btn') === city;
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (isSelected) {
+            btn.className = 'city-card rounded-md p-gutter-md border-2 border-primary bg-primary-container text-left flex flex-col gap-1 transition-colors duration-state-change cursor-pointer';
+            if (icon) {
+              icon.textContent = 'check_circle';
+              icon.className = 'material-symbols-outlined text-primary text-title-lg';
+              icon.style.fontVariationSettings = "'FILL' 1";
+            }
+          } else {
+            btn.className = 'city-card rounded-md p-gutter-md border border-outline-variant bg-surface-container-low text-left flex flex-col gap-1 transition-colors duration-state-change hover:bg-surface-container cursor-pointer';
+            if (icon) {
+              icon.textContent = 'radio_button_unchecked';
+              icon.className = 'material-symbols-outlined text-on-surface-variant text-title-lg';
+              icon.style.fontVariationSettings = "'FILL' 0";
+            }
+          }
+        });
+      }
+
+      cityButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setCity(btn.getAttribute('data-city-btn'));
+        });
+      });
+
+      if (headerSelect) {
+        headerSelect.addEventListener('change', function (e) {
+          setCity(e.target.value);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

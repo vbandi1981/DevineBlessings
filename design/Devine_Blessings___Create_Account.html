@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devine Blessings — Create Account</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Pilot Geography Notice Bar -->
+    <div class="bg-tertiary text-on-tertiary py-2 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md flex items-center gap-2" data-design-text-token="body-md">
+          <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">location_on</span>
+          <span>Currently serving Vijayawada and Guntur. More cities coming soon!</span>
+        </p>
+        <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Pilot Phase · Andhra Pradesh</span>
+      </div>
+    </div>
+
+    <!-- Minimal Auth Header -->
+    <header class="bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="AuthPortal.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Sign In</span>
+        </a>
+
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="36" height="36" rx="8" fill="#651B2E"></rect>
+            <path d="M18 7V29M11.5 14.5H24.5" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M13 24C15.5 22 20.5 22 23 24" stroke="#FFFDF7" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-md text-primary tracking-wide leading-none" data-design-text-token="title-md">DEVINE BLESSINGS</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section px-gutter-md">
+      <div class="max-w-3xl mx-auto w-full flex flex-col gap-gutter-lg">
+
+        <section class="rounded-xl bg-surface border border-outline-variant p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-xl">
+          <!-- Page Title -->
+          <div class="flex flex-col gap-1 border-b border-outline-variant pb-gutter-md">
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Believer Registration · Vijayawada &amp; Guntur Pilot</span>
+            <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Create Your Devine Blessings Account
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Enter your personal, contact, address, and denomination details to send Christian gifts and request church blessings.
+            </p>
+          </div>
+
+          <form id="create-account-form" class="flex flex-col gap-gutter-xl">
+
+            <!-- 1. Personal Details -->
+            <fieldset class="flex flex-col gap-gutter-md">
+              <legend class="font-headline text-headline-md text-on-surface mb-2" data-design-text-token="headline-md">1. Personal Details</legend>
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+                <div class="md:col-span-6 flex flex-col gap-1">
+                  <label for="full-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name</label>
+                  <input id="full-name" type="text" required placeholder="e.g. Anand Rao" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+                <div class="md:col-span-3 flex flex-col gap-1">
+                  <label for="user-age" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Age</label>
+                  <input id="user-age" type="number" min="13" max="120" required placeholder="e.g. 34" class="rounded-md border border-outline-variant bg-surface font-mono text-mono-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+                </div>
+                <div class="md:col-span-3 flex flex-col gap-1">
+                  <label for="user-gender" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Gender</label>
+                  <select id="user-gender" required class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value>Select</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- 2. Contact Details -->
+            <fieldset class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+              <legend class="font-headline text-headline-md text-on-surface mb-2" data-design-text-token="headline-md">2. Contact Information</legend>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <label for="mobile-number" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Mobile Number</label>
+                  <input id="mobile-number" type="tel" required placeholder="+91 98480 00000" class="rounded-md border border-outline-variant bg-surface font-mono text-mono-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label for="email-address" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address</label>
+                  <input id="email-address" type="email" required placeholder="anand.rao@example.in" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- 3. Address Details -->
+            <fieldset class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+              <legend class="font-headline text-headline-md text-on-surface mb-2" data-design-text-token="headline-md">3. Residential Address</legend>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="md:col-span-2 flex flex-col gap-1">
+                  <label for="street-address" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">House No., Street &amp; Area / Locality</label>
+                  <input id="street-address" type="text" required placeholder="e.g. D.No. 14-2-48, Samba Murthy Road, Bavajipet" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label for="city-select" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">City (Pilot Region)</label>
+                  <select id="city-select" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value="Vijayawada">Vijayawada, Andhra Pradesh</option>
+                    <option value="Guntur">Guntur, Andhra Pradesh</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label for="pin-code" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">PIN Code</label>
+                  <input id="pin-code" type="text" value="520002" required class="rounded-md border border-outline-variant bg-surface font-mono text-mono-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- 4. Denomination & Diocese -->
+            <fieldset class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+              <legend class="font-headline text-headline-md text-on-surface mb-2" data-design-text-token="headline-md">4. Faith &amp; Church Affiliation</legend>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <label for="denomination" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Denomination</label>
+                  <select id="denomination" required class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value>Select Denomination</option>
+                    <option value="Lutheran (AELC)">Lutheran (AELC)</option>
+                    <option value="Catholic (Latin / Syro-Malabar / Syro-Malankara)">Catholic (Latin / Syro-Malabar / Syro-Malankara)</option>
+                    <option value="Church of South India (CSI)">Church of South India (CSI)</option>
+                    <option value="Baptist">Baptist</option>
+                    <option value="Methodist">Methodist</option>
+                    <option value="Pentecostal / Evangelical">Pentecostal / Evangelical</option>
+                    <option value="Orthodox">Orthodox</option>
+                    <option value="Non-Denominational / Other">Non-Denominational / Other</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label for="diocese" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Diocese / Synod (Optional)</label>
+                  <input id="diocese" type="text" placeholder="e.g. East Guntur Synod / Vijayawada Diocese" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+                <div class="md:col-span-2 flex flex-col gap-1">
+                  <label for="home-church" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Preferred Home Church (Optional)</label>
+                  <select id="home-church" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option value>Select later during checkout</option>
+                    <option value="St. Peter&#39;s Lutheran Church (East Parish), Vijayawada">St. Peter&#39;s Lutheran Church (East Parish), Vijayawada</option>
+                    <option value="St. Paul&#39;s Cathedral (CSI), Vijayawada">St. Paul&#39;s Cathedral (CSI), Vijayawada</option>
+                    <option value="Andhra Evangelical Lutheran Church, Guntur">Andhra Evangelical Lutheran Church, Guntur</option>
+                    <option value="Telugu Baptist Church, Guntur">Telugu Baptist Church, Guntur</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- 5. Account Security -->
+            <fieldset class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+              <legend class="font-headline text-headline-md text-on-surface mb-2" data-design-text-token="headline-md">5. Account Security</legend>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <label for="pwd" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Create Password</label>
+                  <div class="relative">
+                    <input id="pwd" type="password" required placeholder="Minimum 8 characters" class="w-full pr-11 rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <button type="button" id="toggle-pwd" aria-label="Show password" class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface">
+                      <span id="eye-pwd" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label for="confirm-pwd" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Confirm Password</label>
+                  <input id="confirm-pwd" type="password" required placeholder="Re-enter password" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+
+              <label class="flex items-center gap-2.5 cursor-pointer pt-1">
+                <input type="checkbox" required class="rounded border-outline-variant text-primary focus:ring-primary">
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  I agree to the DEVINE BLESSINGS Terms of Service and Privacy Policy.
+                </span>
+              </label>
+            </fieldset>
+
+            <!-- Submit & Sign In Link -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Already have an account? <a href="AuthPortal.html" class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">Sign In</a>
+              </p>
+              <button type="submit" class="px-8 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Create Account</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation Banner -->
+          <div id="account-created-banner" hidden class="rounded-lg bg-success-container border border-outline-variant p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-success text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+            <div class="flex flex-col gap-1">
+              <p id="created-summary" class="font-body text-body-md text-on-surface" data-design-text-token="body-md"></p>
+              <a href="../home/Homepage.html" class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">Enter Devine Blessings →</a>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const citySelect = document.getElementById('city-select');
+      const pinCode = document.getElementById('pin-code');
+      const togglePwd = document.getElementById('toggle-pwd');
+      const pwdInput = document.getElementById('pwd');
+      const eyePwd = document.getElementById('eye-pwd');
+      const form = document.getElementById('create-account-form');
+      const banner = document.getElementById('account-created-banner');
+      const summary = document.getElementById('created-summary');
+
+      citySelect.addEventListener('change', () => {
+        pinCode.value = citySelect.value === 'Vijayawada' ? '520002' : '522002';
+      });
+
+      togglePwd.addEventListener('click', () => {
+        const isPwd = pwdInput.type === 'password';
+        pwdInput.type = isPwd ? 'text' : 'password';
+        eyePwd.textContent = isPwd ? 'visibility_off' : 'visibility';
+        togglePwd.setAttribute('aria-label', isPwd ? 'Hide password' : 'Show password');
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('full-name').value || 'Believer';
+        const city = citySelect.value;
+        const denom = document.getElementById('denomination').value || 'Christian';
+        summary.textContent = `Welcome, ${name}! Your Devine Blessings account (${denom}, ${city}) has been created.`;
+        banner.hidden = false;
+        banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout &amp; Blessing Request — Devine Blessings</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Pilot Geography Notice Bar -->
+    <div class="bg-tertiary text-on-tertiary py-2 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md flex items-center gap-2" data-design-text-token="body-md">
+          <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">location_on</span>
+          <span>Currently serving Vijayawada and Guntur. More cities coming soon!</span>
+        </p>
+        <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Pilot Phase · Andhra Pradesh</span>
+      </div>
+    </div>
+
+    <!-- Focused Task Flow Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <a href="../marketplace/GiftMarketplace.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change shrink-0" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span class="hidden sm:inline">Back to Marketplace</span>
+          </a>
+          <span class="hidden sm:inline-block h-6 w-px bg-outline-variant" aria-hidden="true"></span>
+          <a href="../home/Homepage.html" class="flex items-center gap-2.5 min-w-0">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+              <rect width="36" height="36" rx="8" fill="#651B2E"></rect>
+              <path d="M18 7V29M11.5 14.5H24.5" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"></path>
+              <path d="M13 24C15.5 22 20.5 22 23 24" stroke="#FFFDF7" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-headline text-title-md text-primary tracking-wide leading-none" data-design-text-token="title-md">DEVINE BLESSINGS</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-primary text-label-md" aria-hidden="true">lock</span>
+            <span>Secure Pilot Checkout</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Page Heading & Step Progress -->
+        <section class="flex flex-col gap-gutter-md border-b border-outline-variant pb-gutter-lg">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Hybrid Model C · Gift Order &amp; Optional Church Blessing</span>
+              <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Complete Your Gift &amp; Blessing Request
+              </h1>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 font-label text-label-sm" data-design-text-token="label-sm">
+              <span id="step-pill-form" class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container border border-primary">1. Delivery &amp; Blessing</span>
+              <span class="text-on-surface-variant" aria-hidden="true">→</span>
+              <span id="step-pill-confirm" class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant">2. Order Confirmation</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Checkout Form View -->
+        <div id="checkout-view" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Steps 1 to 7 & Payment -->
+          <form id="checkout-form" class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+            <!-- Step 1: Pilot City Selection -->
+            <section class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">1. Confirm Pilot Delivery City</h2>
+                <span class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Vijayawada &amp; Guntur Only</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Orders are currently fulfilled only within Vijayawada and Guntur, Andhra Pradesh. Orders outside these two cities cannot be placed yet.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="cursor-pointer rounded-md border-2 border-primary bg-primary-container p-gutter-md flex items-center justify-between gap-2">
+                  <div class="flex flex-col">
+                    <span class="font-title text-title-md text-on-primary-container" data-design-text-token="title-md">Vijayawada</span>
+                    <span class="font-body text-body-md text-on-primary-container" data-design-text-token="body-md">Andhra Pradesh · Active Pilot</span>
+                  </div>
+                  <input type="radio" name="pilotCity" value="Vijayawada" checked class="text-primary focus:ring-primary">
+                </label>
+                <label class="cursor-pointer rounded-md border border-outline-variant bg-surface p-gutter-md flex items-center justify-between gap-2 hover:bg-surface-container">
+                  <div class="flex flex-col">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Guntur</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Andhra Pradesh · Active Pilot</span>
+                  </div>
+                  <input type="radio" name="pilotCity" value="Guntur" class="text-primary focus:ring-primary">
+                </label>
+              </div>
+            </section>
+
+            <!-- Step 2 & 3 & 7: Church Selection & Blessing Preference -->
+            <section class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">2. Blessing Preference &amp; Church</h2>
+                <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Separate Review</span>
+              </div>
+
+              <div class="grid grid-cols-1 gap-gutter-sm">
+                <label class="cursor-pointer rounded-md border-2 border-primary bg-surface p-gutter-md flex items-start gap-3">
+                  <input type="radio" name="blessingPref" value="request" checked class="mt-1 text-primary focus:ring-primary">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Request a blessing from a participating church</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                      Your blessing request is routed separately to the selected church&#39;s authorized representative for review and scheduling.
+                    </span>
+                  </div>
+                </label>
+
+                <label class="cursor-pointer rounded-md border border-outline-variant bg-surface p-gutter-md flex items-start gap-3 hover:bg-surface-container">
+                  <input type="radio" name="blessingPref" value="none" class="mt-1 text-primary focus:ring-primary">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Send the gift without a blessing request</span>
+                    <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                      Deliver the gift and personal message card directly to your loved one.
+                    </span>
+                  </div>
+                </label>
+              </div>
+
+              <!-- Church Selector (visible when blessing requested) -->
+              <div id="church-select-box" class="rounded-md bg-surface border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+                <label for="selected-church" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Select Church for Blessing Request</label>
+                <select id="selected-church" class="w-full rounded border border-outline-variant bg-surface-container-low px-3 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="St. Peter&#39;s Lutheran Church (East Parish), Samba Murthy Road, Vijayawada">St. Peter&#39;s Lutheran Church (East Parish) · Samba Murthy Rd, Vijayawada (Pilot Target #1)</option>
+                  <option value="St. Paul&#39;s CSI Centenary Church, Vijayawada">St. Paul&#39;s CSI Centenary Church · Benz Circle, Vijayawada (Prospective Demo)</option>
+                  <option value="Grace Lutheran Fellowship Church, Guntur">Grace Lutheran Fellowship Church · Brodipet, Guntur (Prospective Demo)</option>
+                </select>
+                <div class="rounded bg-primary-container p-3 flex items-start gap-2 text-on-primary-container">
+                  <span class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true">info</span>
+                  <p class="font-body text-body-md text-pretty" data-design-text-token="body-md">
+                    <strong>Blessing Policy:</strong> Placing a gift order never automatically grants a blessing. The church representative independently reviews, accepts or declines, and schedules all blessing requests.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 4, 5 & 6: Recipient Details, Occasion & Personal Message -->
+            <section class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">3. Recipient Details &amp; Personal Message</h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Recipient Full Name *</span>
+                  <input id="recipient-name" type="text" required value="Graceamma Rao" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Recipient Mobile Number *</span>
+                  <input id="recipient-phone" type="tel" required value="+91 98480 12345" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface font-mono focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+
+                <label class="flex flex-col gap-1.5 sm:col-span-2">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Delivery Address *</span>
+                  <input id="recipient-address" type="text" required value="Door No. 27-14-42, Governorpet, Near Samba Murthy Road" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">City (Locked to Pilot)</span>
+                  <input id="recipient-city" type="text" readonly value="Vijayawada, Andhra Pradesh" class="w-full rounded border border-outline-variant bg-surface-container px-3 py-2 text-body-md text-on-surface-variant cursor-not-allowed">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">PIN Code *</span>
+                  <input id="recipient-pin" type="text" required value="520002" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface font-mono focus:border-primary focus:ring-1 focus:ring-primary">
+                </label>
+
+                <label class="flex flex-col gap-1.5 sm:col-span-2">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Occasion</span>
+                  <select id="occasion" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                    <option value="Birthday">Birthday Blessing</option>
+                    <option value="Wedding Anniversary">Wedding Anniversary</option>
+                    <option value="Baptism / Child Dedication">Baptism / Child Dedication</option>
+                    <option value="Housewarming Prayer">Housewarming Prayer</option>
+                    <option value="Thanksgiving &amp; Family Prayer">Thanksgiving &amp; Family Prayer</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-1.5 sm:col-span-2">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Personal Message for Card</span>
+                  <textarea id="personal-message" rows="3" class="w-full rounded border border-outline-variant bg-surface px-3 py-2 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">Wishing you abundant peace, health, and God&#39;s grace on your special day. With love from our family.</textarea>
+                </label>
+              </div>
+            </section>
+
+            <!-- Step 9: Payment Method -->
+            <section class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">4. Payment Method (INR)</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <label class="cursor-pointer rounded-md border-2 border-primary bg-surface p-gutter-md flex items-center gap-2.5">
+                  <input type="radio" name="paymentMethod" value="UPI (GPay / PhonePe)" checked class="text-primary focus:ring-primary">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">UPI / QR</span>
+                </label>
+                <label class="cursor-pointer rounded-md border border-outline-variant bg-surface p-gutter-md flex items-center gap-2.5 hover:bg-surface-container">
+                  <input type="radio" name="paymentMethod" value="Credit / Debit Card" class="text-primary focus:ring-primary">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Card</span>
+                </label>
+                <label class="cursor-pointer rounded-md border border-outline-variant bg-surface p-gutter-md flex items-center gap-2.5 hover:bg-surface-container">
+                  <input type="radio" name="paymentMethod" value="Net Banking" class="text-primary focus:ring-primary">
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Net Banking</span>
+                </label>
+              </div>
+            </section>
+
+          </form>
+
+          <!-- Right Column: Step 8 Order Summary -->
+          <aside class="lg:col-span-4 rounded-lg bg-surface-container border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md sticky top-24">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Order Summary</h2>
+
+            <div class="flex flex-col gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBG0OmsxgXKl-4CV2ZpcZgObZ4DTVfBKv_-ov97wro91bezdU5LK589uvIWlStHqxlPsjwlml7ElumTz0kQgmpo2lw0TEpovjjK3jkB5sX7mkdNrEF1I3Sqp3X_QD7B6CARqDI3z2iIn55oug3q2tC7a8KdtdzlrYOYTdTOEFv4k-_ARWq1_wmQI10JiRVYX_apdRlY7XEjEcXUJgKFPvOVlEna3uEM2yDVko2_pKVEEgaIJGnfdm3JAgcsKQ" alt="Pocket Holy Bible" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="e08951c718cbe61d===../../images/gift_pocket_bible.jpg">
+                  <div class="min-w-0">
+                    <p class="font-title text-title-md text-on-surface leading-tight" data-design-text-token="title-md">Pocket Holy Bible</p>
+                    <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Qty: 1</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">₹580</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsWVtPuONfL_UVG27g2DkCLl1u2H444wm_eVqjL09_Kq0USpuJnZi-Z1fDWR1Kc4XNS7y8HSkpsjsv3H-_UvUYwyjreBJ85H1AWH4kmFTOUixLTP35NfVk3S8fzXzgM1b3l9r3z56AEGBEMuZAtt9-4pxjdNFWhDUswg-Zi6vm7d8R5xQIzsOCJEt2Zb_KgP0de36q3FCWPCck6-yJLczpn6pA6JYIj5aA0wUMJBwkVCuCe7Ac2HNIf0IiiQ" alt="Christian Greeting Card Set" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="2d3035927a9f8efd===../../images/gift_greeting_card.jpg">
+                  <div class="min-w-0">
+                    <p class="font-title text-title-md text-on-surface leading-tight" data-design-text-token="title-md">Christian Greeting Cards</p>
+                    <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Qty: 1</p>
+                  </div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">₹500</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2 font-body text-body-md">
+              <div class="flex justify-between text-on-surface-variant">
+                <span>Gift Subtotal</span>
+                <span class="font-mono tabular-nums text-on-surface">₹1,080</span>
+              </div>
+              <div class="flex justify-between text-on-surface-variant">
+                <span>Pilot City Delivery (<span id="summary-city">Vijayawada</span>)</span>
+                <span class="font-mono tabular-nums text-success">Free</span>
+              </div>
+              <div class="flex justify-between text-on-surface-variant">
+                <span>Church Blessing Request</span>
+                <span id="summary-blessing-fee" class="font-label text-label-sm text-primary">Separate Review</span>
+              </div>
+              <div class="flex justify-between border-t border-outline-variant pt-3 mt-1">
+                <span class="font-title text-title-md text-on-surface">Total Payable</span>
+                <span class="font-mono text-headline-md text-primary tabular-nums">₹1,080</span>
+              </div>
+            </div>
+
+            <button type="button" id="place-order-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-lg">Place Order &amp; Submit</span>
+            </button>
+
+            <p class="font-body text-body-md text-on-surface-variant text-center text-pretty" data-design-text-token="body-md">
+              Blessing requests are never auto-confirmed upon payment.
+            </p>
+          </aside>
+        </div>
+
+        <!-- Step 10: Order Confirmation View (Hidden until submitted) -->
+        <section id="confirmation-view" hidden class="max-w-3xl mx-auto w-full flex flex-col gap-gutter-lg">
+          <div class="rounded-lg bg-success-container border border-outline-variant p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-display-md text-success" aria-hidden="true">task_alt</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface" data-design-text-token="display-md">Gift Order Confirmed</h2>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-lg" data-design-text-token="body-lg">
+              Thank you! Your gift order has been received for <strong id="conf-city">Vijayawada</strong> delivery.
+            </p>
+            <div class="mt-2 px-4 py-2 rounded-full bg-surface border border-outline-variant font-mono text-mono-md text-on-surface tabular-nums">
+              Order ID: DB-VJA-2026-4821
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <!-- Gift Delivery Status -->
+            <article class="rounded-lg bg-surface border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Gift Delivery</h3>
+                <span class="px-3 py-1 rounded-full bg-success-container text-success font-label text-label-sm" data-design-text-token="label-sm">Confirmed</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Recipient: <strong id="conf-recipient" class="text-on-surface">Graceamma Rao</strong>
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Estimated Delivery: <strong class="text-on-surface">Tomorrow, 10:00 AM – 01:00 PM</strong>
+              </p>
+            </article>
+
+            <!-- Separate Blessing Request Status -->
+            <article class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Blessing Request</h3>
+                <span id="conf-blessing-badge" class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Pending Church Review</span>
+              </div>
+              <p id="conf-church-name" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                St. Peter&#39;s Lutheran Church (East Parish), Vijayawada
+              </p>
+              <p id="conf-blessing-note" class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Request ID: <span class="font-mono">BLR-2026-1094</span>. Awaiting independent review and scheduling by an authorized church representative.
+              </p>
+            </article>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+            <a href="../marketplace/GiftMarketplace.html" class="px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change" data-design-text-token="label-lg">
+              Continue Browsing Gifts
+            </a>
+            <button type="button" id="back-to-form-btn" class="px-6 py-3 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">
+              Edit Order Details
+            </button>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer id="footer" class="bg-tertiary text-on-tertiary py-section border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-secondary" data-design-text-token="headline-md">DEVINE BLESSINGS</span>
+          <p class="font-body text-body-md text-surface-container max-w-sm text-pretty" data-design-text-token="body-md">
+            DEVINE BLESSINGS – Connecting Faith, Churches &amp; Loved Ones. Currently serving Vijayawada and Guntur in our controlled Andhra Pradesh pilot.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Platform</h3>
+          <a href="../church-directory/ChurchDirectory.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Church Directory</a>
+          <a href="../marketplace/GiftMarketplace.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">Gift Marketplace</a>
+          <a href="../church-profile/StPetersLutheranChurch.html" class="font-body text-body-md text-surface-container hover:text-secondary" data-design-text-token="body-md">St. Peter&#39;s Lutheran Church</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-tertiary" data-design-text-token="title-md">Pilot &amp; Governance</h3>
+          <p class="font-body text-body-md text-surface-container text-pretty" data-design-text-token="body-md">
+            Hybrid Model C: Gift fulfillment is managed centrally; church blessing requests are reviewed and confirmed solely by authorized church representatives.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const cityRadios = document.querySelectorAll('input[name="pilotCity"]');
+      const blessingRadios = document.querySelectorAll('input[name="blessingPref"]');
+      const recipientCityInput = document.getElementById('recipient-city');
+      const recipientPinInput = document.getElementById('recipient-pin');
+      const summaryCity = document.getElementById('summary-city');
+      const summaryBlessingFee = document.getElementById('summary-blessing-fee');
+      const churchSelectBox = document.getElementById('church-select-box');
+      const selectedChurch = document.getElementById('selected-church');
+
+      const placeOrderBtn = document.getElementById('place-order-btn');
+      const backToFormBtn = document.getElementById('back-to-form-btn');
+      const checkoutView = document.getElementById('checkout-view');
+      const confirmationView = document.getElementById('confirmation-view');
+      const stepPillForm = document.getElementById('step-pill-form');
+      const stepPillConfirm = document.getElementById('step-pill-confirm');
+
+      cityRadios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          const city = radio.value;
+          recipientCityInput.value = city + ', Andhra Pradesh';
+          recipientPinInput.value = city === 'Vijayawada' ? '520002' : '522002';
+          summaryCity.textContent = city;
+        });
+      });
+
+      blessingRadios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          const isRequest = radio.value === 'request';
+          churchSelectBox.hidden = !isRequest;
+          summaryBlessingFee.textContent = isRequest ? 'Separate Review' : 'Not Requested';
+        });
+      });
+
+      placeOrderBtn.addEventListener('click', () => {
+        const city = document.querySelector('input[name="pilotCity"]:checked').value;
+        const blessingPref = document.querySelector('input[name="blessingPref"]:checked').value;
+        document.getElementById('conf-city').textContent = city;
+        document.getElementById('conf-recipient').textContent = document.getElementById('recipient-name').value || 'Loved One';
+
+        const badge = document.getElementById('conf-blessing-badge');
+        const churchName = document.getElementById('conf-church-name');
+        const note = document.getElementById('conf-blessing-note');
+
+        if (blessingPref === 'request') {
+          badge.textContent = 'Pending Church Review';
+          badge.className = 'px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm';
+          churchName.textContent = selectedChurch.value;
+          note.textContent = 'Request ID: BLR-2026-1094. Awaiting independent review and scheduling by an authorized church representative.';
+        } else {
+          badge.textContent = 'Gift-Only Order';
+          badge.className = 'px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm';
+          churchName.textContent = 'No church blessing requested';
+          note.textContent = 'Your gift and personal message card will be delivered directly.';
+        }
+
+        checkoutView.hidden = true;
+        confirmationView.hidden = false;
+        stepPillForm.className = 'px-3 py-1 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant';
+        stepPillConfirm.className = 'px-3 py-1 rounded-full bg-primary-container text-on-primary-container border border-primary';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      backToFormBtn.addEventListener('click', () => {
+        confirmationView.hidden = true;
+        checkoutView.hidden = false;
+        stepPillForm.className = 'px-3 py-1 rounded-full bg-primary-container text-on-primary-container border border-primary';
+        stepPillConfirm.className = 'px-3 py-1 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant';
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devine Blessings — Login &amp; Registration</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33fb2236de313d73===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'burgundy': '#651B2E',
+        'royal-gold': '#C6A15B',
+        'ivory': '#FFFDF7',
+        'warm-beige': '#F5F0E7',
+        'deep-navy': '#17263C',
+        'primary': '#651B2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEE',
+        'on-primary-container': '#400014',
+        'secondary': '#C6A15B',
+        'on-secondary': '#17263C',
+        'secondary-container': '#FFEFD7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#17263C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EBF1FF',
+        'on-tertiary-container': '#0C1C31',
+        'surface': '#FFFDF7',
+        'surface-container-low': '#FAF6EE',
+        'surface-container': '#F5F0E7',
+        'surface-container-high': '#E7E2D9',
+        'on-surface': '#17263C',
+        'on-surface-variant': '#544245',
+        'outline': '#877274',
+        'outline-variant': '#D9C1C3',
+        'success': '#1F6E43',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#0D3B22',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3D6',
+        'on-warning-container': '#3D2600',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Pilot Geography Notice Bar -->
+    <div class="bg-tertiary text-on-tertiary py-2 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md flex items-center gap-2" data-design-text-token="body-md">
+          <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">location_on</span>
+          <span>Currently serving Vijayawada and Guntur. More cities coming soon!</span>
+        </p>
+        <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Pilot Phase · Andhra Pradesh</span>
+      </div>
+    </div>
+
+    <!-- Minimal Auth Header (No App Nav) -->
+    <header class="bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Homepage.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Homepage</span>
+        </a>
+
+        <a href="../home/Homepage.html" class="flex items-center gap-2.5">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="36" height="36" rx="8" fill="#651B2E"></rect>
+            <path d="M18 7V29M11.5 14.5H24.5" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"></path>
+            <path d="M13 24C15.5 22 20.5 22 23 24" stroke="#FFFDF7" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-md text-primary tracking-wide leading-none" data-design-text-token="title-md">DEVINE BLESSINGS</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Centered Auth Card -->
+    <main class="flex-1 flex items-center justify-center py-section px-gutter-md">
+      <section class="w-full max-w-lg rounded-xl bg-surface border border-outline-variant p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+
+        <div class="flex flex-col gap-1 text-center">
+          <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Vijayawada &amp; Guntur Pilot Access</span>
+          <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            Welcome to Devine Blessings
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Sign in or register as a believer sending gifts, or as an authorized church representative.
+          </p>
+        </div>
+
+        <!-- Role Switcher -->
+        <div class="grid grid-cols-2 gap-2 p-1 rounded-lg bg-surface-container border border-outline-variant" role="tablist" aria-label="Account Type">
+          <button type="button" role="tab" aria-selected="true" data-role="customer" class="role-tab py-2.5 px-3 rounded-md bg-surface text-primary border border-outline-variant font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Believer / Customer</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-role="church" class="role-tab py-2.5 px-3 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Church Representative</span>
+          </button>
+        </div>
+
+        <!-- Sign In / Register Switcher -->
+        <div class="flex items-center justify-center gap-gutter-lg border-b border-outline-variant pb-gutter-sm">
+          <button type="button" data-mode="signin" class="mode-tab font-label text-label-lg text-primary border-b-2 border-primary pb-1">
+            <span data-design-text-token="label-lg">Sign In</span>
+          </button>
+          <button type="button" data-mode="register" class="mode-tab font-label text-label-lg text-on-surface-variant hover:text-on-surface pb-1">
+            <span id="register-tab-label" data-design-text-token="label-lg">Create Account</span>
+          </button>
+        </div>
+
+        <!-- Auth Form -->
+        <form id="auth-form" class="flex flex-col gap-gutter-md">
+
+          <!-- Registration-Only Fields -->
+          <div id="register-fields" hidden class="flex flex-col gap-gutter-md">
+            <div id="church-only-fields" hidden class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <label for="church-name-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Church / Parish Name</label>
+                <input id="church-name-input" type="text" placeholder="e.g. St. Peter&#39;s Lutheran Church (East Parish)" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1">
+                  <label for="rep-role-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Representative Role</label>
+                  <select id="rep-role-input" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                    <option>Senior Pastor / Priest</option>
+                    <option>Parish Secretary</option>
+                    <option>Authorized Deacon / Elder</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label for="denom-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Denomination / Diocese</label>
+                  <input id="denom-input" type="text" placeholder="e.g. Lutheran / CSI / Catholic" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="full-name-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name</label>
+              <input id="full-name-input" type="text" placeholder="Enter your full name" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <label for="phone-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Mobile Number</label>
+                <input id="phone-input" type="tel" placeholder="+91 98480 00000" class="rounded-md border border-outline-variant bg-surface font-mono text-mono-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+              </div>
+              <div class="flex flex-col gap-1">
+                <label for="pilot-city-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Pilot City</label>
+                <select id="pilot-city-input" class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                  <option value="Vijayawada">Vijayawada, AP</option>
+                  <option value="Guntur">Guntur, AP</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shared Email & Password -->
+          <div class="flex flex-col gap-1">
+            <label for="email-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address</label>
+            <input id="email-input" type="email" value="anand.rao@example.in" required class="rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <label for="password-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Password</label>
+              <a id="forgot-link" href="#forgot" class="font-label text-label-sm text-primary hover:underline" data-design-text-token="label-sm">Forgot password?</a>
+            </div>
+            <div class="relative">
+              <input id="password-input" type="password" value="••••••••••" required class="w-full pr-11 rounded-md border border-outline-variant bg-surface font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              <button type="button" id="toggle-password" aria-label="Show password" class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface">
+                <span id="eye-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <p id="church-note" hidden class="rounded-md bg-secondary-container p-gutter-sm font-body text-body-md text-on-secondary-container text-pretty" data-design-text-token="body-md">
+            New church onboarding requests are held in <strong>Onboarding / Partnership Pending</strong> status until verified by DEVINE BLESSINGS.
+          </p>
+
+          <button type="submit" id="submit-btn" class="w-full py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+            <span id="submit-label" data-design-text-token="label-lg">Sign In as Believer</span>
+          </button>
+        </form>
+
+        <!-- Interactive Feedback Banner -->
+        <div id="auth-feedback" hidden class="rounded-lg bg-success-container border border-outline-variant p-gutter-md flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-success text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col gap-1">
+            <p id="feedback-text" class="font-body text-body-md text-on-surface" data-design-text-token="body-md"></p>
+            <a id="feedback-link" href="../marketplace/GiftMarketplace.html" class="font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">Continue to Gift Marketplace →</a>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      let role = 'customer';
+      let mode = 'signin';
+
+      const roleTabs = document.querySelectorAll('.role-tab');
+      const modeTabs = document.querySelectorAll('.mode-tab');
+      const registerFields = document.getElementById('register-fields');
+      const churchOnlyFields = document.getElementById('church-only-fields');
+      const churchNote = document.getElementById('church-note');
+      const forgotLink = document.getElementById('forgot-link');
+      const submitLabel = document.getElementById('submit-label');
+      const registerTabLabel = document.getElementById('register-tab-label');
+      const emailInput = document.getElementById('email-input');
+      const passwordInput = document.getElementById('password-input');
+      const togglePassword = document.getElementById('toggle-password');
+      const eyeIcon = document.getElementById('eye-icon');
+      const authForm = document.getElementById('auth-form');
+      const authFeedback = document.getElementById('auth-feedback');
+      const feedbackText = document.getElementById('feedback-text');
+      const feedbackLink = document.getElementById('feedback-link');
+
+      function syncUI() {
+        authFeedback.hidden = true;
+        registerFields.hidden = mode === 'signin';
+        forgotLink.hidden = mode === 'register';
+        churchOnlyFields.hidden = !(mode === 'register' && role === 'church');
+        churchNote.hidden = !(mode === 'register' && role === 'church');
+        registerTabLabel.textContent = role === 'church' ? 'Onboard Church' : 'Create Account';
+
+        if (role === 'customer') {
+          emailInput.value = mode === 'signin' ? 'anand.rao@example.in' : '';
+          submitLabel.textContent = mode === 'signin' ? 'Sign In as Believer' : 'Create Believer Account';
+        } else {
+          emailInput.value = mode === 'signin' ? 'parish.office@stpetersvja.org' : '';
+          submitLabel.textContent = mode === 'signin' ? 'Sign In to Church Portal' : 'Submit Church Onboarding Request';
+        }
+      }
+
+      roleTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          role = tab.dataset.role;
+          roleTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'role-tab py-2.5 px-3 rounded-md bg-surface text-primary border border-outline-variant font-label text-label-md transition-colors duration-state-change'
+              : 'role-tab py-2.5 px-3 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          syncUI();
+        });
+      });
+
+      modeTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          mode = tab.dataset.mode;
+          modeTabs.forEach((t) => {
+            const active = t === tab;
+            t.className = active
+              ? 'mode-tab font-label text-label-lg text-primary border-b-2 border-primary pb-1'
+              : 'mode-tab font-label text-label-lg text-on-surface-variant hover:text-on-surface pb-1';
+          });
+          syncUI();
+        });
+      });
+
+      togglePassword.addEventListener('click', () => {
+        const isPwd = passwordInput.type === 'password';
+        passwordInput.type = isPwd ? 'text' : 'password';
+        eyeIcon.textContent = isPwd ? 'visibility_off' : 'visibility';
+        togglePassword.setAttribute('aria-label', isPwd ? 'Hide password' : 'Show password');
+      });
+
+      authForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        authFeedback.hidden = false;
+        if (role === 'customer') {
+          feedbackText.textContent = mode === 'signin'
+            ? 'Signed in as Believer for Vijayawada & Guntur pilot.'
+            : 'Believer account created! You can now send gifts and request blessings.';
+          feedbackLink.href = '../home/Homepage.html';
+          feedbackLink.textContent = 'Enter Devine Blessings →';
+        } else {
+          feedbackText.textContent = mode === 'signin'
+            ? 'Signed in to the Authorized Church Representative Portal.'
+            : 'Church onboarding request submitted (Status: Onboarding / Partnership Pending).';
+          feedbackLink.href = '../church-dashboard/ChurchBlessingDashboard.html';
+          feedbackLink.textContent = 'Open Church Blessing Dashboard →';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
