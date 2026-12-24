@@ -12,7 +12,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 // ==========================================
 
 // GitHub Pages project deployment URL
-const base = '/DevineBlessings/';
+const base = '/';
 
 // Resolve project directory safely in ESM
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
